@@ -1,0 +1,8 @@
+2026-03-16 13:44:57.798843: {"type": "Pothole", "timestamp": "16/03/2026, 13:44:57", "priority": "URGENT", "source": "AI_AUTO_DETECTOR"}
+2026-03-16 13:45:13.543730: {"type": "Pothole", "timestamp": "16/03/2026, 13:45:13", "priority": "URGENT", "source": "AI_AUTO_DETECTOR"}
+2026-03-16 13:46:16.996850: {"type": "Pothole", "timestamp": "16/03/2026, 13:46:16", "priority": "URGENT", "source": "AI_AUTO_DETECTOR"}
+2026-03-16 13:53:07.526814: {"type": "Pothole", "timestamp": "16/03/2026, 13:53:07", "priority": "URGENT", "source": "AI_AUTO_DETECTOR"}
+2026-03-22 13:22:59.442927: {"type": "Pothole", "timestamp": "22/03/2026, 13:22:59", "priority": "URGENT", "source": "AI_AUTO_DETECTOR"}
+2026-03-22 13:23:07.415412: {"type": "Pothole", "timestamp": "22/03/2026, 13:23:07", "priority": "URGENT", "source": "AI_AUTO_DETECTOR"}
+2026-03-22 13:23:21.223589: {"type": "Pothole", "timestamp": "22/03/2026, 13:23:21", "priority": "URGENT", "source": "AI_AUTO_DETECTOR"}
+2026-03-22 13:23:24.250467: {"type": "Pothole", "timestamp": "22/03/2026, 13:23:24", "priority": "URGENT", "source": "AI_AUTO_DETECTOR"}
